@@ -1,5 +1,3 @@
-# Setup and Integration
-
 Odot Media packages utilize [Composer](http://getcomposer.org/), for more information on how to install Composer please read the [Composer Documentation](https://getcomposer.org/doc/00-intro.md).
 
 ## Preperation
