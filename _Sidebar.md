@@ -1,3 +1,7 @@
-[HOME](http://odotmedia.com)
+[**HOME**](Home)
 
-[Setup Dashboard](setup-and-integration/Setup-and-Integration.md)
+[**Setup Dashboard**](Setup-and-Integration)
+
+[**Usage**]()
+
+- [Configuration](Configuration)
