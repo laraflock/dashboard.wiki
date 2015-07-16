@@ -4,7 +4,7 @@ Odot Media packages utilize [Composer](http://getcomposer.org/), for more inform
 Open your `composer.json` file and add the following to the `require` array:
 
 ```
-"odotmedia/dashboard": "1.0.*"
+"odotmedia/dashboard": "2.0.*"
 ```
 
 > **Note:** Make sure that after the required changes your `composer.json` file is valid running `composer validate`.
