@@ -7,70 +7,222 @@ Here is the default settings inside this config file:
 
 return [
     /*
-     * Title on pages
-     */
-    'title'          => 'Dashboard',
+    |--------------------------------------------------------------------------
+    | Version
+    |--------------------------------------------------------------------------
+    |
+    | Display version of the application in the footer of the dashboard.
+    |
+    */
+
+    'version'                   => '2.0',
     /*
-     * Credits in footer of page
-     */
-    'credits'        => 'Odot Media LLC',
+    |--------------------------------------------------------------------------
+    | Dashboard Title
+    |--------------------------------------------------------------------------
+    |
+    | This is used in the top left of the Admin LTE template, it is used as
+    | the main title of the dashboard panel itself.
+    |
+    */
+
+    'title'                     => 'Dashboard',
     /*
-     * Default role during user registration
-     */
-    'defaultRole'    => 'registered',
+    |--------------------------------------------------------------------------
+    | Small Dashboard Title
+    |--------------------------------------------------------------------------
+    |
+    | This is used in the top left of the Admin LTE template when sidebar-mini
+    | class has been added to the body tag.
+    |
+    */
+
+    'smallTitle'                => 'Dash',
     /*
-     * Allow registration by new users via registration form
-     */
-    'registration'   => false,
+    |--------------------------------------------------------------------------
+    | Footer Credits
+    |--------------------------------------------------------------------------
+    |
+    | By default this will be used for the copyright on the inside of the
+    | admin panel. This will also output the current year so the copyright
+    | stays up to date, you can easily override this inside the view itself.
+    |
+    */
+
+    'credits'                   => 'Odot Media LLC',
     /*
-     * Requires user activate before activation
-     */
-    'activations'    => false,
+    |--------------------------------------------------------------------------
+    | Default Role on User Creation
+    |--------------------------------------------------------------------------
+    |
+    | By default the role that a user is assigned to during registration
+    | or user creation from the admin panel. The default role is setup
+    | during the dashboard:install or dashboard:setup CLI commands.
+    |
+    */
+
+    'defaultRole'               => 'registered',
     /*
-     * Use the default routes
-     * - true, odotmedia/dashboard takes care of the routes
-     * - false, you'll take care of routing yourself
-     */
-    'routes'         => true,
+    |--------------------------------------------------------------------------
+    | User Registration
+    |--------------------------------------------------------------------------
+    |
+    | By default the user registration is turned off. This would be set if
+    | you would like to have public users be able to create an account using
+    | a registration form. This will create a user and depending on the
+    | config setting below for activations will either activate the account
+    | or not activate the account upon successful registration.
+    |
+    */
+
+    'registration'              => false,
     /*
-     * Override the view namespace
-     */
-    'viewNamespace' => 'dashboard',
+    |--------------------------------------------------------------------------
+    | User Activations
+    |--------------------------------------------------------------------------
+    |
+    | By default user activations are turned off. This is a built in feature
+    | in Cartalyst\Sentinel that would require activation of a user account
+    | before a user can login. This is usually sent via email to a user
+    | with a link to submit the activation code.
+    |
+    */
+
+    'activations'               => false,
+    /*
+    |--------------------------------------------------------------------------
+    | Package routes
+    |--------------------------------------------------------------------------
+    |
+    | By default this packages routes will be used, if you would like to
+    | change any major workflows, you can set this to false and setup
+    | your custom routes and controllers inside the application. You can
+    | copy and paste the routes from this package so default routes that
+    | are called will still be available.
+    |
+    */
+
+    'routes'                    => true,
+    /*
+    |--------------------------------------------------------------------------
+    | Override the View Namespace
+    |--------------------------------------------------------------------------
+    |
+    | Override the default view namespace to be used for this packages views.
+    |
+    */
+
+    'viewNamespace'             => 'dashboard',
+    /*
+    |--------------------------------------------------------------------------
+    | Auth Repository Class
+    |--------------------------------------------------------------------------
+    |
+    | Use package auth repository class, or use your own. This will
+    | automatically bind inside the service provider. If left blank the
+    | default repository class will be loaded.
+    |
+    | Default Repository: Odotmedia\Dashboard\Repositories\Auth\AuthRepository
+    |
+    | * NOTICE *
+    | If you would like to use your own repository class, be sure to implement
+    | the following interface and extend the base repository class:
+    |
+    | Base Repository: Odotmedia\Dashboard\Repositories\Base\BaseRepository
+    | Auth Interface: Odotmedia\Dashboard\Repositories\Auth\AuthRepositoryInterface
+    |
+    */
+
+    'authRepositoryClass'       => 'Odotmedia\Dashboard\Repositories\Auth\AuthRepository',
+    /*
+    |--------------------------------------------------------------------------
+    | Permission Repository Class
+    |--------------------------------------------------------------------------
+    |
+    | Use package permission repository class, or use your own. This will
+    | automatically bind inside the service provider. If left blank the
+    | default repository class will be loaded.
+    |
+    | Default Repository: Odotmedia\Dashboard\Repositories\Permission\PermissionRepository
+    |
+    | * NOTICE *
+    | If you would like to use your own repository class, be sure to implement
+    | the following interface and extend the base repository class:
+    |
+    | Base Repository: Odotmedia\Dashboard\Repositories\Base\BaseRepository
+    | Permission Interface: Odotmedia\Dashboard\Repositories\Permission\PermissionRepositoryInterface
+    |
+    */
+
+    'permissionRepositoryClass' => 'Odotmedia\Dashboard\Repositories\Permission\PermissionRepository',
+    /*
+    |--------------------------------------------------------------------------
+    | Role Repository Class
+    |--------------------------------------------------------------------------
+    |
+    | Use package role repository class, or use your own. This will
+    | automatically bind inside the service provider. If left blank the
+    | default repository class will be loaded.
+    |
+    | Default Repository: Odotmedia\Dashboard\Repositories\Role\RoleRepository
+    |
+    | * NOTICE *
+    | If you would like to use your own repository class, be sure to implement
+    | the following interface and extend the base repository class:
+    |
+    | Base Repository: Odotmedia\Dashboard\Repositories\Base\BaseRepository
+    | Role Interface: Odotmedia\Dashboard\Repositories\Role\RoleRepositoryInterface
+    |
+    */
+
+    'roleRepositoryClass'       => 'Odotmedia\Dashboard\Repositories\Role\RoleRepository',
+    /*
+    |--------------------------------------------------------------------------
+    | User Repository Class
+    |--------------------------------------------------------------------------
+    |
+    | Use package user repository class, or use your own. This will
+    | automatically bind inside the service provider. If left blank the
+    | default repository class will be loaded.
+    |
+    | Default Repository: Odotmedia\Dashboard\Repositories\User\UserRepository
+    |
+    | * NOTICE *
+    | If you would like to use your own repository class, be sure to implement
+    | the following interface and extend the base repository class:
+    |
+    | Base Repository: Odotmedia\Dashboard\Repositories\Base\BaseRepository
+    | User Interface: Odotmedia\Dashboard\Repositories\User\UserRepositoryInterface
+    |
+    */
+
+    'userRepositoryClass'       => 'Odotmedia\Dashboard\Repositories\User\UserRepository',
+    /*
+    |--------------------------------------------------------------------------
+    | AdminLTE Theme
+    |--------------------------------------------------------------------------
+    |
+    | You will be able to decide easily which theme you want to load for the
+    | AdminLTE Dashboard template. There are multiple colors to choose from
+    | that are already pre-built, or you can create your own as well. The
+    | following themes are available by default:
+    |
+    | - skin-black-light
+    | - skin-black
+    | - skin-blue-light
+    | - skin-blue
+    | - skin-green-light
+    | - skin-green
+    | - skin-purple-light
+    | - skin-purple
+    | - skin-red-light
+    | - skin-red
+    | - skin-yellow-light
+    | - skin-yellow
+    |
+    */
+
+    'theme'                     => 'skin-blue',
 ];
 
 ```
-
-## Title
-
-This is the default name that shows up on the dashboard itself over the side navigation.
-
-## Credits
-
-This is the default credits that the dashboard will have in the copyright area of the dashboard.
-
-## Default Role
-
-This is the default role that a user will get assigned to when doing the following:
-
-- Signs up for an account through registration
-- Admin creates a user through the dashboard itself
-
-> __Important:__ This will fail if you do not do one of the CLI setups, please refer to the [Setup and Integration](Setup-and-Integration) documentation.
-
-## Registration
-
-This will activate the route of `/auth/register` and allow registration to take place for the application.
-
-## Activations
-
-This will activate the route of `/auth/activate` and require that new registrations and user creations from the dashboard to actually activate their account before logging in.
-
-> __Important:__ This package does not include emails or workflow to fire events to send activation codes to the user. We will think about adding this in a future release.
-
-## Routes
-
-This is active by default and this means you will be registering the packages routes and controllers. This will allow you to start using this, but can also be turned off in order to setup custom workflows to your applications need.
-
-## View Namespace
-
-This is used to override the vendor prefix of the views. This will also override where the views get published in your application as well, or will allow other packages to easily extend the views to their needs.
