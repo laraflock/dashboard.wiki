@@ -1,10 +1,10 @@
-Odot Media packages utilize [Composer](http://getcomposer.org/), for more information on how to install Composer please read the [Composer Documentation](https://getcomposer.org/doc/00-intro.md).
+Laraflock packages utilize [Composer](http://getcomposer.org/), for more information on how to install Composer please read the [Composer Documentation](https://getcomposer.org/doc/00-intro.md).
 
 ## Preperation
 Open your `composer.json` file and add the following to the `require` array:
 
 ```
-"odotmedia/dashboard": "2.0.*"
+"laraflock/dashboard": "2.0.*"
 ```
 
 > **Note:** Make sure that after the required changes your `composer.json` file is valid running `composer validate`.
@@ -29,7 +29,7 @@ After installing the package, open your Laravel config file located at `config/a
 In the `$providers` array add the following service provider for this package.
 
 ```php
-Odotmedia\Dashboard\Providers\DashboardServiceProvider::class,
+Laraflock\Dashboard\Providers\DashboardServiceProvider::class,
 ```
 
 This will also register all the dependencies that this package has inside the `DashboardServiceProvider` class.

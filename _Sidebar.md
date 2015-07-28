@@ -5,3 +5,5 @@
 [**Usage**]()
 
 - [Configuration](Configuration)
+- [Controllers](Controllers)
+- [Routes](Routes)

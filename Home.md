@@ -6,6 +6,5 @@ This wiki is the main source of documentation for __developers__ working with (o
 
 The following support channels can be used for contact.
 
-- [Twitter](https://twitter.com/odotmedia)
-- [Email](mailto:info@odotmedia.com)
-- [Gitter](https://gitter.im/odotmedia/dashboard)
+- [Twitter](https://twitter.com/ianmolson)
+- [Email](mailto:me@ianolson.io)
