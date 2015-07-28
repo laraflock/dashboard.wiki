@@ -1,4 +1,4 @@
-During the installation process a new configuration file will be copied to your `config` directory named `odotmedia.dashboard.php`.
+During the installation process a new configuration file will be copied to your `config` directory named `laraflock.dashboard.php`.
 
 Here is the default settings inside this config file:
 
