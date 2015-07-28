@@ -77,7 +77,7 @@ By default you can use the routes in this package. They are the following:
 
 ## Using your own Routes?
 
-If you are using your own routes and controllers, I would copy and paste the routes file over to your `app/Http/routes.php` file, and edit from there. You'll need to make some edits to your `app\Providers\RouteServiceProvider.php` on line 17.
+If you are using your own routes and controllers, I would copy and paste the routes file over to your `app/Http/routes.php` file, and edit from there. You'll need to make some edits to your `app/Providers/RouteServiceProvider.php` on line 17.
 
 __Change:__ `protected $namespace = 'App\Http\Controllers';`
 
