@@ -3,8 +3,14 @@ Laraflock packages utilize [Composer](http://getcomposer.org/), for more informa
 ## Preperation
 Open your `composer.json` file and add the following to the `require` array:
 
+```json
+"laraflock/dashboard": "~3.0"
 ```
-"laraflock/dashboard": "2.0.*"
+
+Or you can just do the following from the command line.
+
+```bash
+composer require laraflock/dashboard
 ```
 
 > **Note:** Make sure that after the required changes your `composer.json` file is valid running `composer validate`.
